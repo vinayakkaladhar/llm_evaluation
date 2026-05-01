@@ -1,0 +1,13 @@
+[{
+"question": "How many downloadble resources are there in the course?",
+"chat_history": [
+    {
+        "role": "human",
+        "content": "how many articles are there in the Selenium webdrive python course?"
+    },
+    {
+        "role": "system",
+        "content": "There are 23 articles in the course"
+    }
+]
+}]
